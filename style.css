@@ -744,7 +744,7 @@ nav a:hover{
     rgba(0,0,0,.45),
     rgba(0,0,0,.45)
     ),
-    url("images/hero.jpg");
+    url("hero.jpg");
 
     background-size:cover;
 
@@ -1582,7 +1582,7 @@ h1,h2{
     rgba(0,0,0,.55)
     ),
 
-    url("images/projekt2.jpg");
+    url("projekt2.jpg");
 
 
     background-size:cover;
